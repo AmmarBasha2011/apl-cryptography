@@ -24,7 +24,7 @@ pip install cryptography
 
 ## الكلمات اللي بتضيفها
 
-**565 عنصراً عربياً** (الدوال: 565، الثوابت: 0).
+**556 عنصراً عربياً** (الدوال: 556، الثوابت: 0).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -183,8 +183,6 @@ pip install cryptography
 | `كريبتوغرافي_كس_509_يكستينسيونس_فرق_CRL_ينديكاتور_بوبليك_بايتات` | `cryptography.x509.extensions.DeltaCRLIndicator.public_bytes` | دالة |
 | `كريبتوغرافي_كس_509_يكستينسيونس_فريشيست_CRL` | `cryptography.x509.extensions.FreshestCRL` | دالة |
 | `كريبتوغرافي_كس_509_يكستينسيونس_فريشيست_CRL_بوبليك_بايتات` | `cryptography.x509.extensions.FreshestCRL.public_bytes` | دالة |
-| `كريبتوغرافي_كس_509_يكستينسيونس_كوستوم_يكستينسيون_نوع` | `cryptography.x509.extensions.CustomExtensionType` | دالة |
-| `كريبتوغرافي_كس_509_يكستينسيونس_كوستوم_يكستينسيون_نوع_بوبليك_بايتات` | `cryptography.x509.extensions.CustomExtensionType.public_bytes` | دالة |
 | `كريبتوغرافي_كس_509_يكستينسيونس_مفتاح_وساج` | `cryptography.x509.extensions.KeyUsage` | دالة |
 | `كريبتوغرافي_كس_509_يكستينسيونس_مفتاح_وساج_بوبليك_بايتات` | `cryptography.x509.extensions.KeyUsage.public_bytes` | دالة |
 | `كريبتوغرافي_كس_509_يكستينسيونس_نامينج_اوثوريتي` | `cryptography.x509.extensions.NamingAuthority` | دالة |
@@ -361,9 +359,7 @@ pip install cryptography
 | `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يد_448_يد_448_بوبليك_مفتاح_فيريفي` | `cryptography.hazmat.primitives.asymmetric.ed448.Ed448PublicKey.verify` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يك_ECDH` | `cryptography.hazmat.primitives.asymmetric.ec.ECDH` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يك_ECDSA` | `cryptography.hazmat.primitives.asymmetric.ec.ECDSA` | دالة |
-| `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يك_برينبول_P_224_R_1` | `cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP224R1` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يك_برينبول_P_256_R_1` | `cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP256R1` | دالة |
-| `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يك_برينبول_P_320_R_1` | `cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP320R1` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يك_برينبول_P_384_R_1` | `cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP384R1` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يك_برينبول_P_512_R_1` | `cryptography.hazmat.primitives.asymmetric.ec.BrainpoolP512R1` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_اسيميتريك_يك_جلب_كورف_فور_ويد` | `cryptography.hazmat.primitives.asymmetric.ec.get_curve_for_oid` | دالة |
@@ -425,11 +421,6 @@ pip install cryptography
 | `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_بكس_7_PKCS_7_ينفيلوب_بويلدير_ضبط_كونتينت_ينكريبتيون_الجوريثم` | `cryptography.hazmat.primitives.serialization.pkcs7.PKCS7EnvelopeBuilder.set_content_encryption_algorithm` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_بكس_7_PKCS_7_ينفيلوب_بويلدير_ينكريبت` | `cryptography.hazmat.primitives.serialization.pkcs7.PKCS7EnvelopeBuilder.encrypt` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_بكس_7_افتح_SSL_ميم_جزء` | `cryptography.hazmat.primitives.serialization.pkcs7.OpenSSLMimePart` | دالة |
-| `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_سش_MLDSA_44_يد_25519_بريفات_مفتاح` | `cryptography.hazmat.primitives.serialization.ssh.MLDSA44Ed25519PrivateKey` | دالة |
-| `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_سش_MLDSA_44_يد_25519_بريفات_مفتاح_بريفات_بايتات` | `cryptography.hazmat.primitives.serialization.ssh.MLDSA44Ed25519PrivateKey.private_bytes` | دالة |
-| `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_سش_MLDSA_44_يد_25519_بريفات_مفتاح_بوبليك_مفتاح` | `cryptography.hazmat.primitives.serialization.ssh.MLDSA44Ed25519PrivateKey.public_key` | دالة |
-| `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_سش_MLDSA_44_يد_25519_بوبليك_مفتاح` | `cryptography.hazmat.primitives.serialization.ssh.MLDSA44Ed25519PublicKey` | دالة |
-| `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_سش_MLDSA_44_يد_25519_بوبليك_مفتاح_بوبليك_بايتات` | `cryptography.hazmat.primitives.serialization.ssh.MLDSA44Ed25519PublicKey.public_bytes` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_سش_SSH_سيرتيفيكات` | `cryptography.hazmat.primitives.serialization.ssh.SSHCertificate` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_سش_SSH_سيرتيفيكات_بوبليك_بايتات` | `cryptography.hazmat.primitives.serialization.ssh.SSHCertificate.public_bytes` | دالة |
 | `كريبتوغرافي_هازمات_بريميتيفيس_سيرياليزاتيون_سش_SSH_سيرتيفيكات_بوبليك_مفتاح` | `cryptography.hazmat.primitives.serialization.ssh.SSHCertificate.public_key` | دالة |
