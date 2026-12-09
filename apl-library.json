@@ -1,18 +1,19 @@
 {
-  "name": "cryptography",
-  "version": "1.0.0",
-  "title": "مكتبة cryptography للغة APL",
-  "description": "التشفير الحديث في بايثون. كلمات عربية للغة APL تلف حزمة cryptography.",
-  "entry": "cryptography_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cryptography"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cryptography"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cryptography"
+ "name": "cryptography",
+ "version": "1.0.0",
+ "title": "مكتبة cryptography للغة APL",
+ "description": "التشفير الحديث في بايثون. كلمات عربية للغة APL تلف حزمة cryptography.",
+ "entry": "cryptography_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cryptography"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cryptography"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cryptography",
+ "package": "cryptography"
 }
