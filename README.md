@@ -1,3 +1,5 @@
+Last updated: 2026-12-03
+
 # مكتبة cryptography للغة APL
 
 التشفير الحديث في بايثون. كلمات عربية للغة APL تلف حزمة Python الحقيقية `cryptography`.
